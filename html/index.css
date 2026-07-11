@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    background-color: #f0f3ff;
+    color: #0038ff;
+}
+#home{
+    display: flex;
+    justify-content: center;
+} 
+#home,#ho{
+    text-align: center;
+    display: flex;
+    list-style: none;
+    gap: 70px;
+
+}
+h2{
+    color: black;
+    background-color: yellow;
+}
+img,figure{
+    width: 200px;
+    height: 300px;
+    margin-right: auto; display: block;
+}
