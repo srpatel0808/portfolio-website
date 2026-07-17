@@ -1,26 +1,113 @@
-h1{
-    text-align: center;
-    text-transform: uppercase;
-    background-color: #f0f3ff;
-    color: #0038ff;
+body {
+    background-color: #09121e;
 }
-#home{
-    display: flex;
-    justify-content: center;
-} 
-#home,#ho{
-    text-align: center;
-    display: flex;
-    list-style: none;
-    gap: 70px;
 
-}
+
+
 h2{
-    color: black;
-    background-color: yellow;
+    color: rgb(255, 255, 255);
+    background-color: #12cae2;
+    display: inline;
 }
 img,figure{
     width: 200px;
     height: 300px;
     margin-right: auto; display: block;
+}
+P{
+    color: white;
+}
+ul{
+    color: white;
+    background-color: #0f1623;
+    border: 2px solid #191919;
+   display: block;
+    border-radius: 20px;
+    padding: 20px 40 px;
+    margin-top: 60px;
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+  
+}
+ul:hover
+{
+    
+}
+h3{
+    color: wheat;
+}
+h4{
+     color: wheat;
+}
+small{
+     color: wheat;
+}
+ul li {
+   margin: 10px 0; 
+}
+
+.glow-btn {
+  padding: 15px 35px;
+  background: transparent;
+  color: #00ffcc;
+  border: 2px solid #00ffcc;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 20px;
+  padding: 10px;
+}
+
+.glow-btn:hover {
+ background: #00ffcc;
+  color: black;
+  box-shadow:
+    0 0 10px #00ffcc,
+    0 0 20px #00ffcc,
+    0 0 40px #00ffcc;
+}
+#home {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px 30px;
+    background-color: #1d2842;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+}
+
+#home h1 {
+    margin: 0;
+    color: #4f7cff;
+    white-space: nowrap;
+}
+
+#ho {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+#ho a {
+    color: white;
+    text-decoration: none;
+}
+
+#home :hover {
+    box-shadow: 0 20px 25px -10px #00ffd5;
+}
+ul:hover{
+    box-shadow: 0 20px 25px -10px #00ffd5; 
+}
+footer{
+    background-color: #1d2842;
+    margin: auto;
+    padding: 20px;
 }
